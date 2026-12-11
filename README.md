@@ -6,9 +6,9 @@ This repository contains the implementation of the Maximum Likelihood Estimation
 
 <b>Understanding the complexity of frequency and phase angle fluctuations in power grids</b><br/>
 Alessandro Lonardi, Jacques M. Maritz, Leonardo Rydin Gorjão, and Christian Beck<br/>
-[<a href="https://arxiv.org/abs/2604.03133" target="_blank">arXiv</a>]<br/>
+[<a href="https://journals.aps.org/prxenergy/abstract/10.1103/w42m-gb7l" target="_blank">PRX Energy 5, 043011 (2026)</a>] [<a href="https://arxiv.org/abs/2604.03133" target="_blank">arXiv</a>]<br/>
 
-The code is made available for the public, if you make use of it please cite our work in the form of the reference above.
+The code is made available for the public, if you make use of it please cite our work in the form of the journal reference above.
 
 Below, we explain how to run the code. You can fit synthetic data (which are also used for tests) and visualize real-world data collected with the PMUs used in our study.
 
