@@ -1,12 +1,12 @@
 <h1>
-Code for: Understanding the complexity of frequency and phase angle fluctuations in power grids
+Code for: Understanding the Complexity of Frequency and Phase Angle Fluctuations in Power Grids
 </h1>
 
 This repository contains the implementation of the Maximum Likelihood Estimation (MLE) and Least Squares (LS) routines, and links to open-source data deposited in <a href="https://zenodo.org/records/19397526" target="_blank">a Zenodo folder</a>.
 
-<b>Understanding the complexity of frequency and phase angle fluctuations in power grids</b><br/>
+<b>Understanding the Complexity of Frequency and Phase Angle Fluctuations in Power Grids</b><br/>
 Alessandro Lonardi, Jacques M. Maritz, Leonardo Rydin Gorjão, and Christian Beck<br/>
-[<a href="https://journals.aps.org/prxenergy/abstract/10.1103/w42m-gb7l" target="_blank">PRX Energy 5, 043011 (2026)</a>] [<a href="https://arxiv.org/abs/2604.03133" target="_blank">arXiv</a>]<br/>
+<a href="https://journals.aps.org/prxenergy/abstract/10.1103/w42m-gb7l" target="_blank">PRX Energy 5, 043011 (2026)</a> [<a href="https://arxiv.org/abs/2604.03133" target="_blank">arXiv</a>]<br/>
 
 The code is made available for the public, if you make use of it please cite our work in the form of the journal reference above.
 
